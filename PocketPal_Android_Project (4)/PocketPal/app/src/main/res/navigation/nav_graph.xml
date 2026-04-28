@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.pocketpal.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"/>
+
+    <fragment
+        android:id="@+id/nav_transactions"
+        android:name="com.pocketpal.ui.transactions.TransactionsFragment"
+        android:label="Transactions"/>
+
+    <fragment
+        android:id="@+id/nav_reports"
+        android:name="com.pocketpal.ui.reports.ReportsFragment"
+        android:label="Reports"/>
+
+    <fragment
+        android:id="@+id/nav_goals"
+        android:name="com.pocketpal.ui.goals.GoalsFragment"
+        android:label="Goals"/>
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.pocketpal.ui.settings.SettingsFragment"
+        android:label="Settings"/>
+
+</navigation>

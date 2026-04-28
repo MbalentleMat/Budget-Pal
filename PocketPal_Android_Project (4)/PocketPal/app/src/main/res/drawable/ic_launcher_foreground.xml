@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Blue circle background -->
+    <path
+        android:fillColor="#2E86C1"
+        android:pathData="M54,54m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0"/>
+
+    <!-- Wallet body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,44H33c-2.2,0 -4,1.8 -4,4v22c0,2.2 1.8,4 4,4h42c2.2,0 4,-1.8 4,-4V48C79,45.8 77.2,44 75,44zM75,70H33V52h42V70z"/>
+
+    <!-- Wallet top flap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,40H35l0,-2c0,-1.1 0.9,-2 2,-2h34c1.1,0 2,0.9 2,2V40z"/>
+
+    <!-- Coin pocket -->
+    <path
+        android:fillColor="#27AE60"
+        android:pathData="M66,61m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+
+</vector>
